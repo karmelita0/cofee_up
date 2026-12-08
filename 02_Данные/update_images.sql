@@ -1,0 +1,16 @@
+UPDATE menu_items SET image='cappuccino.jpg' WHERE id=1;
+UPDATE menu_items SET image='latte.jpg' WHERE id=2;
+UPDATE menu_items SET image='americano.jpg' WHERE id=3;
+UPDATE menu_items SET image='raf.jpg' WHERE id=4;
+UPDATE menu_items SET image='flatwhite.jpg' WHERE id=5;
+UPDATE menu_items SET image='espresso.jpg' WHERE id=6;
+UPDATE menu_items SET image='matcha.jpg' WHERE id=7;
+UPDATE menu_items SET image='cocoa.jpg' WHERE id=8;
+UPDATE menu_items SET image='sea_buckthorn.jpg' WHERE id=9;
+UPDATE menu_items SET image='iced_latte.jpg' WHERE id=10;
+UPDATE menu_items SET image='lemonade.jpg' WHERE id=11;
+UPDATE menu_items SET image='croissant.jpg' WHERE id=12;
+UPDATE menu_items SET image='syrniki.jpg' WHERE id=13;
+UPDATE menu_items SET image='sandwich.jpg' WHERE id=14;
+UPDATE menu_items SET image='cinnamon.jpg' WHERE id=15;
+UPDATE menu_items SET image='cheesecake.jpg' WHERE id=16;
